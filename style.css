@@ -1,0 +1,15 @@
+:root{
+    --primary: #5E3BEE;
+    --color: #1C1E53;
+    }
+
+.home{
+    color: var(--primary) !important;
+}
+.color{
+    color: var(--color) !important;
+}
+.btn-purple{
+    border: 1px solid var(--primary);
+    color: var(--primary);
+}
