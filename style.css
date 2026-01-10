@@ -1,6 +1,6 @@
 :root{
-    --primary: #5E3BEE;
-    --color: #1C1E53;
+    --primary:#5E3BEE ;
+    --color: #1f0740;
     }
 
 .home{
@@ -12,4 +12,7 @@
 .btn-purple{
     border: 1px solid var(--primary);
     color: var(--primary);
+}
+.hero{
+    background-color: #F5FCFF;
 }
